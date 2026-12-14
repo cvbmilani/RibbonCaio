@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "dgSpecHash": "0HWaJJNReuw=",
+  "success": true,
+  "projectFilePath": "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\RibCaio03.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.applicationinsights\\2.22.0\\microsoft.applicationinsights.2.22.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.codecoverage\\17.10.0\\microsoft.codecoverage.17.10.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.net.test.sdk\\17.10.0\\microsoft.net.test.sdk.17.10.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testing.extensions.telemetry\\1.2.1\\microsoft.testing.extensions.telemetry.1.2.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testing.extensions.trxreport.abstractions\\1.2.1\\microsoft.testing.extensions.trxreport.abstractions.1.2.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testing.extensions.vstestbridge\\1.2.1\\microsoft.testing.extensions.vstestbridge.1.2.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testing.platform\\1.2.1\\microsoft.testing.platform.1.2.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testing.platform.msbuild\\1.2.1\\microsoft.testing.platform.msbuild.1.2.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.5.0\\microsoft.testplatform.objectmodel.17.5.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\mstest.testadapter\\3.4.3\\mstest.testadapter.3.4.3.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\mstest.testframework\\3.4.3\\mstest.testframework.3.4.3.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\nuget.frameworks\\5.11.0\\nuget.frameworks.5.11.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.collections.immutable\\1.5.0\\system.collections.immutable.1.5.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.diagnostics.diagnosticsource\\5.0.0\\system.diagnostics.diagnosticsource.5.0.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.reflection.metadata\\1.6.0\\system.reflection.metadata.1.6.0.nupkg.sha512",
+    "C:\\Users\\camilani\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

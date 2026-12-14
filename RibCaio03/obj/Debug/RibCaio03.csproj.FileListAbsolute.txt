@@ -1,0 +1,12 @@
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\bin\Debug\RibCaio03.dll
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\bin\Debug\RibCaio03.pdb
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\bin\Debug\RibCaio03.dll.manifest
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\bin\Debug\RibCaio03.vsto
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\bin\Debug\Microsoft.Office.Tools.Common.v4.0.Utilities.dll
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.csproj.AssemblyReference.cache
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.Properties.Resources.resources
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.csproj.GenerateResource.cache
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.csproj.CoreCompileInputs.cache
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.csproj.Up2Date
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.dll
+C:\Users\camilani\OneDrive\040_Prog\PPoint\RibCaio03\RibCaio03\obj\Debug\RibCaio03.pdb

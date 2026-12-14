@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="Ribbon_Load">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabHome">
+        <group id="CustomGroup" label="Add-in Tools" insertAfterMso="GroupClipboard">
+          <button id="btnSmartPaster" label="Smart Paster" imageMso="Paste" showLabel="false" onAction="OnSmartPasterClick"/>
+          <button id="btnWrap" label="Wrap Text" imageMso="CharacterSpacingGallery" onAction="OnWrapClick" showLabel="false"/>
+          <button id="btnZeroTextMargin" label="Zero Text Margin" imageMso="TableCellMarginsGallery" onAction="OnZeroTextMarginClick" showLabel="false"/>
+          <toggleButton idMso="PictureCrop" showLabel="false"/>
+          <button idMso="TableDelete" showLabel="false"/>
+          <button idMso="TableDeleteColumns" showLabel="false" screentip="Delete Columns (Ctrl+Alt+Shift+C)"/>
+          <button idMso="TableDeleteRows" showLabel="false" screentip="Delete Rows (Ctrl+Alt+Shift+R)"/>
+          <button idMso="TableInsertRowsAbove" showLabel="false" screentip="Insert Rows Above (Ctrl+Alt+Shift+Up)"/>
+          <button idMso="TableInsertRowsBelow" showLabel="false" screentip="Insert Rows Below (Ctrl+Alt+Shift+Down)"/>
+          <button idMso="TableInsertColumnsLeft" showLabel="false" screentip="Insert Columns Left (Ctrl+Alt+Shift+Left)"/>
+          <button idMso="TableInsertColumnsRight" showLabel="false" screentip="Insert Columns Right (Ctrl+Alt+Shift+Right)"/>
+        </group>
+        <group id="grpThemeFontColors" label="Font">
+          <box id="boxThemeFontColors" boxStyle="horizontal">
+            <box id="boxFontColorsLeft" boxStyle="vertical">
+              <button id="btnFontAccent1" tag="0" label="Accent 1" showLabel="false"
+                      screentip="Font Color: Accent 1 (Ctrl+Shift+3)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+              <button id="btnFontAccent3" tag="2" label="Accent 3" showLabel="false"
+                      screentip="Font Color: Accent 3 (Ctrl+Shift+5)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+              <button id="btnFontBackground1" tag="4" label="Background 1" showLabel="false"
+                      screentip="Font Color: Background 1 (Light 1) (Ctrl+Shift+1)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+            </box>
+            <box id="boxFontColorsRight" boxStyle="vertical">
+              <button id="btnFontAccent2" tag="1" label="Accent 2" showLabel="false"
+                      screentip="Font Color: Accent 2 (Ctrl+Shift+4)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+              <button id="btnFontAccent4" tag="3" label="Accent 4" showLabel="false"
+                      screentip="Font Color: Accent 4 (Ctrl+Shift+6)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+              <button id="btnFontText1" tag="5" label="Text 1" showLabel="false"
+                      screentip="Font Color: Text 1 (Dark 1) (Ctrl+Shift+2)"
+                      getImage="GetAccentImage" getEnabled="GetAccentEnabled"
+                      onAction="OnAccentFontClick"/>
+            </box>
+          </box>
+        </group>
+        <group id="grpAlignObjects" label="Align Objects">
+          <button id="btnAlignUp" label="Align Up" imageMso="ObjectsAlignTop" showLabel="false"
+                  tag="Top" onAction="OnAlignmentClick"
+                  screentip="Align Up (Ctrl+Shift+Up)"/>
+          <button id="btnAlignBottom" label="Align Bottom" imageMso="ObjectsAlignBottom" showLabel="false"
+                  tag="Bottom" onAction="OnAlignmentClick"
+                  screentip="Align Bottom (Ctrl+Shift+Down)"/>
+          <button id="btnAlignLeft" label="Align Left" imageMso="ObjectsAlignLeft" showLabel="false"
+                  tag="Left" onAction="OnAlignmentClick"
+                  screentip="Align Left (Ctrl+Shift+Left)"/>
+          <button id="btnAlignRight" label="Align Right" imageMso="ObjectsAlignRight" showLabel="false"
+                  tag="Right" onAction="OnAlignmentClick"
+                  screentip="Align Right (Ctrl+Shift+Right)"/>
+          <button id="btnAlignCenter" label="Align Center" imageMso="ObjectsAlignCenterHorizontal" showLabel="false"
+                  tag="Center" onAction="OnAlignmentClick"
+                  screentip="Align Center (Ctrl+Alt+Down)"/>
+          <button id="btnAlignMiddle" label="Align Middle" imageMso="ObjectsAlignMiddleVertical" showLabel="false"
+                  tag="Middle" onAction="OnAlignmentClick"
+                  screentip="Align Middle (Ctrl+Alt+Up)"/>
+          <button id="btnDistributeHorizontal" label="Dist Horiz" imageMso="AlignDistributeHorizontally" showLabel="false"
+                  tag="Horizontal" onAction="OnAlignmentClick"
+                  screentip="Distribute Horizontally (Alt+Shift+Right)"/>
+          <button id="btnDistributeVertical" label="Dist Vertical" imageMso="AlignDistributeVertically" showLabel="false"
+                  tag="Vertical" onAction="OnAlignmentClick"
+                  screentip="Distribute Vertically (Alt+Shift+Left)"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
+

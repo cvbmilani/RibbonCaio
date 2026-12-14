@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\RibCaio03.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\RibCaio03.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\RibCaio03.Tests.csproj",
+        "projectName": "RibCaio03.Tests",
+        "projectPath": "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\RibCaio03.Tests.csproj",
+        "packagesPath": "C:\\Users\\camilani\\.nuget\\packages\\",
+        "outputPath": "C:\\Prog\\RibCaio03\\RibCaio03.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\camilani\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "framework": "net48",
+            "targetAlias": "net48",
+            "projectReferences": {
+              "C:\\Prog\\RibCaio03\\RibCaio03\\RibCaio03.csproj": {
+                "projectPath": "C:\\Prog\\RibCaio03\\RibCaio03\\RibCaio03.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net48": {
+          "framework": "net48",
+          "targetAlias": "net48",
+          "dependencies": {
+            "MSTest.TestAdapter": {
+              "target": "Package",
+              "version": "[3.4.3, )"
+            },
+            "MSTest.TestFramework": {
+              "target": "Package",
+              "version": "[3.4.3, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.10.0, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prog\\RibCaio03\\RibCaio03\\RibCaio03.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Prog\\RibCaio03\\RibCaio03\\RibCaio03.csproj",
+        "projectName": "RibCaio03",
+        "projectPath": "C:\\Prog\\RibCaio03\\RibCaio03\\RibCaio03.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "framework": "net48",
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {
+          "framework": "net48"
+        }
+      }
+    }
+  }
+}
